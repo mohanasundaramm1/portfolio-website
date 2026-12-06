@@ -1,10 +1,10 @@
 {
   "summary": {
-    "total_repos": 20,
+    "total_repos": 21,
     "total_stars": 2,
     "total_forks": 0,
-    "total_commits": 3,
-    "total_events": 9,
+    "total_commits": 5,
+    "total_events": 12,
     "most_active_event": "PushEvent"
   },
   "languages": [
@@ -15,6 +15,10 @@
     {
       "name": "Jupyter Notebook",
       "count": 5
+    },
+    {
+      "name": "PLpgSQL",
+      "count": 1
     },
     {
       "name": "HTML",
@@ -29,15 +33,39 @@
     {
       "date": "2026-11-26",
       "commits": 2
+    },
+    {
+      "date": "2026-11-27",
+      "commits": 2
     }
   ],
   "event_breakdown": {
-    "PushEvent": 3,
-    "CreateEvent": 1,
+    "CreateEvent": 2,
+    "PushEvent": 5,
     "PullRequestEvent": 3,
     "WatchEvent": 2
   },
   "repos": [
+    {
+      "name": "mohanasundaramm1/Aegis-Thermal",
+      "description": null,
+      "language": "PLpgSQL",
+      "stars": 0,
+      "forks": 0,
+      "updated": "2026-11-30",
+      "pushed": "2026-11-30",
+      "url": "https://github.com/mohanasundaramm1/Aegis-Thermal"
+    },
+    {
+      "name": "mohanasundaramm1/portfolio-website",
+      "description": null,
+      "language": "HTML",
+      "stars": 0,
+      "forks": 0,
+      "updated": "2026-11-08",
+      "pushed": "2026-11-29",
+      "url": "https://github.com/mohanasundaramm1/portfolio-website"
+    },
     {
       "name": "mohanasundaramm1/Scam-shield",
       "description": null,
@@ -47,16 +75,6 @@
       "updated": "2026-11-28",
       "pushed": "2026-11-28",
       "url": "https://github.com/mohanasundaramm1/Scam-shield"
-    },
-    {
-      "name": "mohanasundaramm1/portfolio-website",
-      "description": null,
-      "language": "HTML",
-      "stars": 0,
-      "forks": 0,
-      "updated": "2026-11-08",
-      "pushed": "2026-11-27",
-      "url": "https://github.com/mohanasundaramm1/portfolio-website"
     },
     {
       "name": "mohanasundaramm1/PhantomEye",
@@ -239,53 +257,18 @@
       "url": "https://github.com/mohanasundaramm1/Face_detetction"
     }
   ],
-  "last_updated": "2026-11-29T06:03:36.218009",
+  "last_updated": "2026-12-06T06:16:51.126903",
   "contributions": {
-    "total": 229,
-    "active_days": 45,
-    "longest_streak": 4,
-    "current_streak": 4,
+    "total": 231,
+    "active_days": 47,
+    "longest_streak": 6,
+    "current_streak": 0,
     "busiest_day": {
       "date": "2026-03-21",
       "count": 28
     },
     "includes_private": true,
     "days": [
-      {
-        "date": "2025-11-30",
-        "count": 0,
-        "level": 0
-      },
-      {
-        "date": "2025-12-01",
-        "count": 0,
-        "level": 0
-      },
-      {
-        "date": "2025-12-02",
-        "count": 0,
-        "level": 0
-      },
-      {
-        "date": "2025-12-03",
-        "count": 0,
-        "level": 0
-      },
-      {
-        "date": "2025-12-04",
-        "count": 0,
-        "level": 0
-      },
-      {
-        "date": "2025-12-05",
-        "count": 0,
-        "level": 0
-      },
-      {
-        "date": "2025-12-06",
-        "count": 0,
-        "level": 0
-      },
       {
         "date": "2025-12-07",
         "count": 0,
@@ -2073,6 +2056,41 @@
       },
       {
         "date": "2026-11-29",
+        "count": 1,
+        "level": 1
+      },
+      {
+        "date": "2026-11-30",
+        "count": 1,
+        "level": 1
+      },
+      {
+        "date": "2026-12-01",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-12-02",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-12-03",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-12-04",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-12-05",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-12-06",
         "count": 0,
         "level": 0
       }
