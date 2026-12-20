@@ -3,9 +3,9 @@
     "total_repos": 20,
     "total_stars": 2,
     "total_forks": 0,
-    "total_commits": 5,
-    "total_events": 16,
-    "most_active_event": "WatchEvent"
+    "total_commits": 8,
+    "total_events": 17,
+    "most_active_event": "PushEvent"
   },
   "languages": [
     {
@@ -37,13 +37,21 @@
     {
       "date": "2026-11-27",
       "commits": 2
+    },
+    {
+      "date": "2026-12-14",
+      "commits": 1
+    },
+    {
+      "date": "2026-12-15",
+      "commits": 2
     }
   ],
   "event_breakdown": {
+    "PushEvent": 8,
     "MemberEvent": 1,
-    "WatchEvent": 5,
+    "WatchEvent": 3,
     "CreateEvent": 2,
-    "PushEvent": 5,
     "PullRequestEvent": 3
   },
   "repos": [
@@ -54,7 +62,7 @@
       "stars": 0,
       "forks": 0,
       "updated": "2026-11-08",
-      "pushed": "2026-12-06",
+      "pushed": "2026-12-13",
       "url": "https://github.com/mohanasundaramm1/portfolio-website"
     },
     {
@@ -248,10 +256,10 @@
       "url": "https://github.com/mohanasundaramm1/Face_detetction"
     }
   ],
-  "last_updated": "2026-12-13T12:03:44.138008",
+  "last_updated": "2026-12-20T03:57:36.925293",
   "contributions": {
-    "total": 231,
-    "active_days": 47,
+    "total": 240,
+    "active_days": 49,
     "longest_streak": 6,
     "current_streak": 0,
     "busiest_day": {
@@ -260,41 +268,6 @@
     },
     "includes_private": true,
     "days": [
-      {
-        "date": "2025-12-14",
-        "count": 0,
-        "level": 0
-      },
-      {
-        "date": "2025-12-15",
-        "count": 0,
-        "level": 0
-      },
-      {
-        "date": "2025-12-16",
-        "count": 0,
-        "level": 0
-      },
-      {
-        "date": "2025-12-17",
-        "count": 0,
-        "level": 0
-      },
-      {
-        "date": "2025-12-18",
-        "count": 0,
-        "level": 0
-      },
-      {
-        "date": "2025-12-19",
-        "count": 0,
-        "level": 0
-      },
-      {
-        "date": "2025-12-20",
-        "count": 0,
-        "level": 0
-      },
       {
         "date": "2025-12-21",
         "count": 0,
@@ -2082,6 +2055,41 @@
       },
       {
         "date": "2026-12-13",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-12-14",
+        "count": 3,
+        "level": 2
+      },
+      {
+        "date": "2026-12-15",
+        "count": 6,
+        "level": 3
+      },
+      {
+        "date": "2026-12-16",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-12-17",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-12-18",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-12-19",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-12-20",
         "count": 0,
         "level": 0
       }
